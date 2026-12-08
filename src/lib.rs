@@ -10,3 +10,5 @@ pub use graph::FlowGraph;
 pub use minimap::Minimap;
 pub use store::FlowState;
 pub use types::*;
+
+mod compat;
